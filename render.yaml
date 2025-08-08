@@ -1,0 +1,9 @@
+services:
+  - type: worker
+    name: pubg-uc-bot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: bash start.sh
+    envVars:
+      - key: BOT_TOKEN
+        value: 8303669813:AAFO6uHdNkihDKmauOexACXw1QFxGXWcy4U
